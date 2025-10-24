@@ -1,0 +1,2 @@
+1. JSON: Universal data format jo koi bhi language samajh skti hai.
+2. JSON is used for structured output format when when you have your projects in multiple languages. For eg. backend=python, frontend=javascript.
